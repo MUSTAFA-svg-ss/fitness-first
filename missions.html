@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta name="description"
+content="Gladiator Fitness is a free home workout platform. Train anywhere without gym fees.">
+
+<meta name="keywords"
+content="home workout, fitness, exercise, bodybuilding">
+
+<meta name="author"
+content="Gladiator Fitness">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Workout Missions | Gladiator Fitness</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/missions.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+<nav class="navbar">
+
+
+<div class="logo">
+
+⚔ GLADIATOR
+
+</div>
+
+
+<ul class="nav-links">
+
+
+<li>
+<a href="index.html">
+Home
+</a>
+</li>
+
+
+<li>
+<a href="training.html">
+Training
+</a>
+</li>
+
+
+<li>
+<a href="missions.html">
+Missions
+</a>
+</li>
+
+
+<li>
+<a href="progress.html">
+Progress
+</a>
+</li>
+
+
+</ul>
+
+
+</nav>
+
+</header>
+
+
+
+
+
+<section class="mission-hero">
+
+
+<h1>
+
+⚔ BATTLE MISSIONS
+
+</h1>
+
+
+<p>
+
+Complete challenges.
+Earn your rank.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="mission-container">
+
+
+
+<div class="mission-box">
+
+
+<h2>
+
+MISSION 01
+
+</h2>
+
+
+<h3>
+
+IRON CHEST TRIAL
+
+</h3>
+
+
+
+<div class="exercise-list">
+
+
+<p>
+
+Push Ups
+
+<span>
+3 × 15
+</span>
+
+</p>
+
+
+
+<p>
+
+Diamond Push Ups
+
+<span>
+3 × 10
+</span>
+
+</p>
+
+
+
+<p>
+
+Plank
+
+<span>
+60 Seconds
+</span>
+
+</p>
+
+
+</div>
+
+
+
+
+<h2 class="reward">
+
++300 XP
+
+</h2>
+
+
+
+<button onclick="startMission()">
+
+ACCEPT MISSION
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<!-- TIMER -->
+
+
+<section class="timer-box">
+
+
+<h2 id="exerciseName">
+
+READY
+
+</h2>
+
+
+<div id="timer">
+
+00:00
+
+</div>
+
+
+
+<button onclick="startTimer()">
+
+START TIMER
+
+</button>
+
+
+
+<button onclick="finishMission()">
+
+COMPLETE
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+<div class="complete-popup" id="completePopup">
+
+
+<h1>
+
+⚔ MISSION COMPLETE
+
+</h1>
+
+
+<p>
+
++300 XP
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<script src="js/timer.js"></script>
+
+<script src="js/missions.js"></script>
+
+
+</body>
+
+</html>
